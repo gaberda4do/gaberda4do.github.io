@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漫剧在线看_漫剧在线看免费平台_漫剧在线看推荐</title>
+<meta name="description" content="漫剧在线看官方平台，提供海量漫剧在线看资源，涵盖都市、玄幻、悬疑多题材。高清流畅播放，每日更新漫剧在线看内容，随时随地追更不停。">
+<meta name="keywords" content="漫剧在线看,漫剧在线看免费,漫剧在线看推荐">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#3a4fd6;
+  --main-dark:#2a3aa8;
+  --accent:#ff7a45;
+  --ink:#1c2033;
+  --ink-2:#4a5169;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --line:#e2e7f3;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(42,58,168,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin-inline:auto}
+h1,h2,h3{line-height:1.35;font-weight:800;letter-spacing:.3px}
+h2{font-size:clamp(22px,2.4vw,30px)}
+h3{font-size:clamp(17px,1.6vw,20px)}
+.section{padding:clamp(46px,6vw,84px) 0}
+.eyebrow{color:var(--main);font-weight:700;font-size:.86rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+.section-head{max-width:760px;margin-bottom:34px}
+.section-head p{color:var(--ink-2);margin-top:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:.7em 1.5em;border-radius:999px;
+  background:var(--main);color:#fff;font-weight:700;border:2px solid var(--main);cursor:pointer;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;font-size:.95rem;
+}
+.btn:hover{background:var(--main-dark);border-color:var(--main-dark);transform:translateY(-2px);box-shadow:0 10px 22px rgba(58,79,214,.28)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--main)}
+.btn.ghost:hover{background:rgba(58,79,214,.08);color:var(--main-dark)}
+/* ===== Header ===== */
+header.site-top{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.22rem;color:var(--main-dark)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:.9rem;
+  background:linear-gradient(135deg,var(--main),#7c5cff);box-shadow:0 6px 16px rgba(58,79,214,.35)
+}
+nav.main-nav ul{display:flex;gap:6px}
+nav.main-nav a{padding:8px 14px;border-radius:999px;font-weight:600;color:var(--ink-2);transition:.2s}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:rgba(58,79,214,.09);color:var(--main-dark)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer;
+  font-size:1.15rem;color:var(--main-dark);
+}
+.menu-toggle:focus-visible{outline:3px solid var(--accent)}
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(124,92,255,.20),transparent 52%),
+    radial-gradient(circle at 8% 88%,rgba(58,79,214,.16),transparent 50%),
+    linear-gradient(160deg,#eef1ff 0%,#f7f9ff 60%,#fdf6f1 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(44px,6vw,86px) 0}
+.hero h1{font-size:clamp(28px,3.9vw,46px);margin-bottom:18px}
+.hero h1 .hl{color:var(--main);position:relative}
+.hero p.lead{color:var(--ink-2);font-size:clamp(15px,1.2vw,18px);max-width:560px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 28px}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--main-dark);padding:6px 14px;border-radius:999px;
+  font-size:.86rem;font-weight:600;box-shadow:0 3px 10px rgba(42,58,168,.06)
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero-stats{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}
+.hero-stats .num{font-size:1.5rem;font-weight:900;color:var(--main-dark)}
+.hero-stats .lbl{font-size:.8rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 22px 50px rgba(28,32,51,.22);aspect-ratio:4/3;object-fit:cover}
+.hero-float{
+  position:absolute;left:-14px;bottom:-18px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:12px;font-size:.85rem;
+}
+.hero-float .dot{width:10px;height:10px;border-radius:50%;background:#2ec27e;box-shadow:0 0 0 5px rgba(46,194,126,.18)}
+/* ===== Grid cards ===== */
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d2f2}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:18px 20px 20px}
+.card-body h3{margin-bottom:8px;font-size:1.05rem}
+.card-body p{color:var(--ink-2);font-size:.9rem}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--main-dark);background:rgba(58,79,214,.1);
+  padding:3px 10px;border-radius:999px;margin-bottom:10px;
+}
+/* ===== Filter / search ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:28px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:8px 18px;border-radius:999px;cursor:pointer;
+  font-weight:600;font-size:.9rem;transition:.2s
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;box-shadow:0 6px 16px rgba(58,79,214,.28)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.search-box{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 18px}
+.search-box input{border:none;outline:none;font-size:.92rem;min-width:180px;background:transparent;color:var(--ink);font-family:inherit}
+.search-box button{border:none;background:var(--main);color:#fff;border-radius:999px;padding:8px 18px;font-weight:700;cursor:pointer;font-family:inherit}
+.search-box button:hover{background:var(--main-dark)}
+.no-result{display:none;padding:34px;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* ===== Feature split ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,60px);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.list-check li{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+.list-check li:last-child{border-bottom:none}
+.list-check .ic{color:var(--main);font-weight:900;flex:none}
+/* ===== Data band ===== */
+.band{background:linear-gradient(120deg,#2a3aa8,#3a4fd6 55%,#6a5cff);color:#fff}
+.band .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;text-align:center}
+.band .stats .num{font-size:clamp(24px,3vw,38px);font-weight:900}
+.band .stats .lbl{opacity:.85;font-size:.88rem}
+/* ===== Article list ===== */
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;display:flex;gap:22px;
+  align-items:flex-start;transition:.25s
+}
+.article-item:hover{box-shadow:var(--shadow);border-color:#c9d2f2;transform:translateY(-3px)}
+.article-item .date{
+  flex:none;width:78px;text-align:center;background:rgba(58,79,214,.08);border-radius:12px;padding:10px 6px;
+  color:var(--main-dark)
+}
+.article-item .date b{display:block;font-size:1.35rem;line-height:1.1}
+.article-item .date span{font-size:.78rem}
+.article-item h3{margin-bottom:6px}
+.article-item p{color:var(--ink-2);font-size:.92rem}
+/* ===== Interaction rows ===== */
+.engage{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:7px 16px;cursor:pointer;font-size:.88rem;font-weight:600;color:var(--ink-2);transition:.2s;font-family:inherit
+}
+.icon-btn:hover{border-color:var(--main);color:var(--main)}
+.icon-btn.active{background:rgba(255,122,69,.12);border-color:var(--accent);color:#c94f19}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* ===== Steps ===== */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;position:relative;transition:.25s
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);font-size:1.7rem;font-weight:900;color:rgba(58,79,214,.18);
+  display:block;margin-bottom:10px;letter-spacing:2px
+}
+.step h3{font-size:1rem;margin-bottom:6px}
+.step p{font-size:.88rem;color:var(--ink-2)}
+/* ===== FAQ ===== */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:20px 22px;font-size:1rem;font-weight:700;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;color:var(--ink);font-family:inherit
+}
+.faq-q:hover{color:var(--main)}
+.faq-q .plus{transition:transform .25s;color:var(--main);font-size:1.3rem;line-height:1}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2)}
+.faq-a p{padding:0 22px 20px;font-size:.93rem}
+/* ===== CTA banner ===== */
+.cta-banner{
+  background:linear-gradient(130deg,#fff3ec,#f0f2ff 60%,#e8ecff);border:1px solid var(--line);
+  border-radius:24px;padding:clamp(30px,5vw,56px);text-align:center
+}
+.cta-banner h2{margin-bottom:12px}
+.cta-banner p{color:var(--ink-2);max-width:640px;margin:0 auto 26px}
+/* ===== Footer ===== */
+footer{background:#171a2b;color:#c3c8dd;padding:56px 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:34px}
+footer h4{color:#fff;font-size:1rem;margin-bottom:16px}
+footer a{color:#c3c8dd;font-size:.9rem;display:inline-block;padding:4px 0;transition:.2s}
+footer a:hover{color:#fff;padding-left:4px}
+.foot-brand .logo{color:#fff;margin-bottom:14px}
+.foot-brand p{font-size:.88rem;color:#9aa1bd}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8b92ae}
+/* ===== Toast / Back-to-top / Modal ===== */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);background:#1c2033;color:#fff;
+  padding:11px 22px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.28)
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;border:none;background:var(--main);
+  color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:150;
+  box-shadow:0 10px 24px rgba(58,79,214,.4)
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--main-dark)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,26,43,.55);display:none;place-items:center;z-index:180;padding:20px
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:30px;box-shadow:0 24px 60px rgba(0,0,0,.3)
+}
+.modal h3{margin-bottom:10px}
+.modal p{color:var(--ink-2);font-size:.92rem;margin-bottom:20px}
+.modal .close-x{
+  float:right;border:none;background:rgba(28,32,51,.06);border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:1rem
+}
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:10px 4vw 16px;box-shadow:0 16px 26px rgba(28,32,51,.08)
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:2px}
+  nav.main-nav a{display:block;padding:12px 14px}
+  .menu-toggle{display:block}
+  .split{grid-template-columns:1fr}
+  .g3,.g4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .article-item{flex-direction:column;gap:14px}
+  .article-item .date{width:auto;display:flex;gap:8px;align-items:baseline;padding:6px 14px}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-box{width:100%}
+  .search-box input{width:100%;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-float{left:0;bottom:-16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-top">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="漫剧在线看 首页">
+      <span class="mark" aria-hidden="true">漫</span>漫剧在线看
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#genres">题材分类</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">漫剧资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn ghost" href="#genres">开始追剧</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">漫剧在线看 · 全天候追更</p>
+        <h1 id="hero-title">漫剧在线看，<br>把每一段故事<span class="hl">看到结局</span></h1>
+        <p class="lead">漫剧在线看是一种把漫画分镜、动态画面与配音叙事融合在一起的全新观看方式。这里汇集都市情感、热血玄幻、悬疑推理、轻松日常等多种漫剧在线看内容，高清流畅、章节完整，无论是在通勤路上还是睡前时光，打开就能继续上一次的剧情。</p>
+        <div class="hero-tags">
+          <span class="tag">都市情感</span>
+          <span class="tag">玄幻热血</span>
+          <span class="tag">悬疑推理</span>
+          <span class="tag">轻松日常</span>
+          <span class="tag">古风志异</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn" href="#genres">浏览全部漫剧在线看</a>
+          <a class="btn ghost" href="#guide">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="num">3800+</div><div class="lbl">漫剧在线看剧集</div></div>
+          <div><div class="num">26</div><div class="lbl">题材分类</div></div>
+          <div><div class="num">每日</div><div class="lbl">漫剧在线看更新</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70" alt="漫剧在线看平台首页展示的沉浸式观看场景">
+        <div class="hero-float"><span class="dot" aria-hidden="true"></span>正在热播 · 漫剧在线看新章节已上线</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Genres -->
+  <section class="section" id="genres" aria-labelledby="genres-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">题材分类</p>
+        <h2 id="genres-title">按你的口味挑一部漫剧在线看</h2>
+        <p>漫剧在线看的魅力在于题材够宽、节奏够快。无论偏爱哪一种情绪，都能在下面的分类里找到对味的漫剧在线看作品，点击标签即可筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" id="chips" role="group" aria-label="漫剧在线看题材筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="都市">都市情感</button>
+          <button class="chip" data-cat="玄幻">玄幻热血</button>
+          <button class="chip" data-cat="悬疑">悬疑推理</button>
+          <button class="chip" data-cat="日常">轻松日常</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索漫剧在线看</label>
+          <input id="searchInput" type="search" placeholder="搜索漫剧在线看名称或题材" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid g4" id="cardsGrid">
+        <article class="card" data-cat="都市" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=60" alt="都市情感漫剧在线看《夜色归途》画面">
+          <div class="card-body">
+            <span class="badge">都市情感</span>
+            <h3>夜色归途</h3>
+            <p>深夜电台主播与城市夜行者之间的相遇，一部节奏细腻的都市漫剧在线看作品。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="玄幻" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=60" alt="玄幻热血漫剧在线看《云上剑鸣》画面">
+          <div class="card-body">
+            <span class="badge">玄幻热血</span>
+            <h3>云上剑鸣</h3>
+            <p>少年提剑登上九重云阶，玄幻漫剧在线看里少见的群像叙事与热血成长线。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="悬疑" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1516414447565-b14be0adf13e?auto=format&fit=crop&w=700&q=60" alt="悬疑推理漫剧在线看《第七封来信》画面">
+          <div class="card-body">
+            <span class="badge">悬疑推理</span>
+            <h3>第七封来信</h3>
+            <p>一桩旧案牵出七封匿名来信，悬疑漫剧在线看里层层反转的代表作。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="日常" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=60" alt="轻松日常漫剧在线看《一起做饭吧》画面">
+          <div class="card-body">
+            <span class="badge">轻松日常</span>
+            <h3>一起做饭吧</h3>
+            <p>合租室友的三餐四季，一部适合放松时段观看的治愈系漫剧在线看。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="玄幻" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=700&q=60" alt="玄幻热血漫剧在线看《山海拾遗录》画面">
+          <div class="card-body">
+            <span class="badge">玄幻热血</span>
+            <h3>山海拾遗录</h3>
+            <p>以山海异兽为线索的东方奇幻，漫剧在线看中画面表现极具国风质感。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="都市" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1519583224865-0bf93c8a2b03?auto=format&fit=crop&w=700&q=60" alt="都市情感漫剧在线看《第二份简历》画面">
+          <div class="card-body">
+            <span class="badge">都市情感</span>
+            <h3>第二份简历</h3>
+            <p>职场新人重启人生的故事，漫剧在线看里少见的现实向都市题材。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="悬疑" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=700&q=60" alt="悬疑推理漫剧在线看《无声站台》画面">
+          <div class="card-body">
+            <span class="badge">悬疑推理</span>
+            <h3>无声站台</h3>
+            <p>末班地铁上的失踪案，节奏紧凑的漫剧在线看，适合一口气看完。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="日常" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=700&q=60" alt="轻松日常漫剧在线看《周末去散步》画面">
+          <div class="card-body">
+            <span class="badge">轻松日常</span>
+            <h3>周末去散步</h3>
+            <p>城市漫游小记，温柔的旁白配乐让漫剧在线看成为一天的放松仪式。</p>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">暂无匹配的漫剧在线看内容，换个关键词试试，例如"都市""悬疑"。</div>
+
+      <div class="engage">
+        <button class="icon-btn like-btn" data-id="g1" aria-pressed="false">♡ 喜欢 <b class="cnt">128</b></button>
+        <button class="icon-btn fav-btn" data-id="g1" aria-pressed="false">☆ 收藏</button>
+        <button class="icon-btn copy-btn" data-copy="漫剧在线看题材分类">⧉ 复制链接</button>
+        <button class="icon-btn share-btn">↗ 分享</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features" style="background:#fff" aria-labelledby="features-title">
+    <div class="container split">
+      <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="用户在移动设备上观看漫剧在线看内容的场景">
+      <div>
+        <p class="eyebrow">平台优势</p>
+        <h2 id="features-title">为什么选择在这里漫剧在线看</h2>
+        <p style="color:var(--ink-2);margin:14px 0 8px">漫剧在线看不只是"能看"，更在于看得舒服、看得连贯。我们从加载速度、画质、章节完整度三个方面打磨体验，让每一次打开都接近零等待。</p>
+        <ul class="list-check">
+          <li><span class="ic">✓</span><span><b>秒开不缓冲：</b>漫剧在线看采用分段加载策略，进度条随点随走，弱网环境也能平稳起播。</span></li>
+          <li><span class="ic">✓</span><span><b>高清画质可切换：</b>支持标清、高清、超清多档，用户可根据流量自由选择漫剧在线看清晰度。</span></li>
+          <li><span class="ic">✓</span><span><b>章节连续完整：</b>每一部漫剧在线看都按顺序归集，不跳章、不缺集，追更不再断片。</span></li>
+          <li><span class="ic">✓</span><span><b>多端同步进度：</b>手机看一半，平板接着看，漫剧在线看的观看记录自动续接。</span></li>
+          <li><span class="ic">✓</span><span><b>内容每日上新：</b>工作日每天补充新章节，节假日加更，漫剧在线看列表始终有新鲜内容。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Data band -->
+  <section class="section band" aria-label="平台数据概览">
+    <div class="container">
+      <div class="stats">
+        <div><div class="num">3800+</div><div class="lbl">漫剧在线看剧集</div></div>
+        <div><div class="num">120万+</div><div class="lbl">累计观看时长（小时）</div></div>
+        <div><div class="num">4.8</div><div class="lbl">漫剧在线看用户评分</div></div>
+        <div><div class="num">98%</div><div class="lbl">播放成功率</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">观看指南</p>
+        <h2 id="guide-title">四步开始你的漫剧在线看</h2>
+        <p>第一次接触漫剧在线看也不用担心，按下面四步就能顺利进入剧情，找到适合自己的追更节奏。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>挑选题材</h3><p>先确定情绪需求：想放松就选日常，想紧张就选悬疑，想燃就选玄幻。漫剧在线看列表支持按题材快速筛选。</p></div>
+        <div class="step"><h3>查看简介</h3><p>每部漫剧在线看都配有分集简介与前情提示，先读简介可以避免看了一半才发现不合胃口。</p></div>
+        <div class="step"><h3>设置清晰度</h3><p>移动网络建议标清，家庭网络可切超清。漫剧在线看的清晰度选项会在下次观看时记住。</p></div>
+        <div class="step"><h3>收藏追更</h3><p>点击收藏后，新章节上线会在漫剧在线看的追更列表里排序提示，不必反复手动搜索。</p></div>
+      </div>
+
+      <div class="split" style="margin-top:clamp(34px,5vw,64px)">
+        <div>
+          <h3 style="margin-bottom:14px">合理安排漫剧在线看时间</h3>
+          <p style="color:var(--ink-2)">追剧最大的乐趣是连续，但连续看太久也会疲惫。我们建议把漫剧在线看分成每天固定的二十到三十分钟时段：通勤时看一集短篇，睡前看半集长篇，既能保持剧情记忆，也不会打乱作息。对刚接触漫剧在线看的新观众，先从单集十到十五分钟的轻量作品入手，更容易形成习惯。</p>
+          <p style="color:var(--ink-2);margin-top:12px">此外，漫剧在线看的内容往往节奏偏快，屏幕亮度、耳机音量与观看距离同样重要。请在不影响他人、不干扰工作和学习的前提下享受漫剧在线看带来的故事体验。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=900&q=70" alt="夜间在手机上连贯观看漫剧在线看的追更体验">
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news" style="background:#fff" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">漫剧资讯</p>
+        <h2 id="news-title">漫剧在线看近期动态</h2>
+        <p>关注更新节奏与题材走向，让漫剧在线看的每一次打开都有明确期待。</p>
+      </div>
+      <div class="grid" style="gap:18px">
+        <article class="article-item">
+          <div class="date"><b>12/03</b><span>2026</span></div>
+          <div>
+            <h3>年末漫剧在线看更新潮开启，多部作品进入完结季</h3>
+            <p>随着年末到来，多部热门漫剧在线看作品陆续进入完结阶段。《夜色归途》确认将于本月内推出最终章，平台同步开放了整季连看入口，方便观众一次性补齐剧情。漫剧在线看编辑组提醒，完结作品的分集简介已同步更新，可放心按顺序追看。</p>
+            <div class="engage">
+              <button class="icon-btn like-btn" data-id="n1" aria-pressed="false">♡ 喜欢 <b class="cnt">86</b></button>
+              <button class="icon-btn fav-btn" data-id="n1" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-item">
+          <div class="date"><b>11/28</b><span>2026</span></div>
+          <div>
+            <h3>悬疑题材持续升温，漫剧在线看新增推理专区</h3>
+            <p>近三个月内，推理类漫剧在线看的播放量同比增长明显。平台为此新增推理专区，按案件结构、叙事视角做二次分类，让喜欢推理解谜的观众可以更快找到符合口味的漫剧在线看作品，同时配有难度提示与剧透开关。</p>
+            <div class="engage">
+              <button class="icon-btn like-btn" data-id="n2" aria-pressed="false">♡ 喜欢 <b class="cnt">64</b></button>
+              <button class="icon-btn fav-btn" data-id="n2" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-item">
+          <div class="date"><b>11/15</b><span>2026</span></div>
+          <div>
+            <h3>画质与音频同步优化，漫剧在线看弱网体验改善</h3>
+            <p>本轮更新重点解决了移动网络下的加载卡顿问题。漫剧在线看采用新的分段预载方案后，地铁、电梯等场景的起播速度明显提升，同时保留了手动切换清晰度的入口，让观众在不同网络环境下都能顺畅漫剧在线看。</p>
+            <div class="engage">
+              <button class="icon-btn like-btn" data-id="n3" aria-pressed="false">♡ 喜欢 <b class="cnt">102</b></button>
+              <button class="icon-btn fav-btn" data-id="n3" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="漫剧在线看近期动态">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container" style="max-width:900px">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2 id="faq-title">关于漫剧在线看的疑问</h2>
+        <p>整理观众最常问的几件事，帮助你更快理解漫剧在线看的内容组织方式。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">漫剧在线看和普通动画有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>漫剧在线看更多保留了漫画的分镜节奏与画面质感，通过局部动态、镜头推移与配音来推进叙事，单集时长通常更短，信息密度更高。普通动画则强调完整动作演出。两者并无优劣，只是适合的观看场景不同。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">没有看过的作品，如何快速判断是否适合自己？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议先看漫剧在线看页面上的题材标签、集数长度与简介三要素。若简介中提到的情绪基调与你当下需求一致，就值得试看第一集。我们也在部分作品下方提供了观众评分与观感关键词，便于横向比较。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">漫剧在线看的更新频率是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>多数连载作品采用每周固定更新，更新日会集中释放新章节；已完结作品则一次性提供全部内容。你可以在收藏后查看追更列表，新章节上线时会有顺序提示，避免遗漏。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">在移动端漫剧在线看会不会消耗很多流量？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>清晰度越高流量消耗越大。建议在移动网络下选择标清，连接稳定网络时再切换高清或超清。漫剧在线看的清晰度选择会被记住，无需每次手动设置。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">观看进度可以跨设备同步吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。同一账号登录后，漫剧在线看会记录每部作品的进度与最近观看位置，在手机、平板之间切换时能自动续接，减少反复寻找章节的麻烦。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-label="开始观看">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>现在就开始，挑选一部漫剧在线看</h2>
+        <p>题材齐全、章节完整、更新稳定。把漫剧在线看放进你的日常空隙里，用二十分钟进入另一个世界。</p>
+        <div class="hero-cta" style="justify-content:center">
+          <a class="btn" href="#genres">进入题材分类</a>
+          <button class="btn ghost" id="openModalBtn" type="button">投稿推荐作品</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="mark" aria-hidden="true">漫</span>漫剧在线看</div>
+        <p>专注漫剧在线看的内容平台，持续更新多题材漫剧在线看作品，为观众提供连贯、清晰、省心的追更体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#top">首页</a>
+        <a href="#genres">题材分类</a>
+        <a href="#features">平台优势</a>
+        <a href="#guide">观看指南</a>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <a href="#genres">都市情感漫剧</a>
+        <a href="#genres">玄幻热血漫剧</a>
+        <a href="#genres">悬疑推理漫剧</a>
+        <a href="#genres">轻松日常漫剧</a>
+      </div>
+      <div>
+        <h4>关注更新</h4>
+        <p style="font-size:.88rem;color:#9aa1bd;margin-bottom:10px">收藏你喜欢的作品，漫剧在线看新章节上线即可在追更列表中优先看到。</p>
+        <a href="#news">查看近期动态 →</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 漫剧在线看 · 本站内容为品牌展示用途</span>
+      <span>关键词：漫剧在线看 · 漫剧在线看免费平台 · 漫剧在线看推荐</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close-x" id="closeModal" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿推荐作品</h3>
+    <p>如果你有想被更多人看到的漫剧在线看作品，可以提交作品名称与题材方向，我们会整理进后续的漫剧在线看推荐列表。</p>
+    <button class="btn" id="modalConfirm" type="button">提交推荐</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"漫剧在线看",
+  "alternateName":"漫剧在线看官方平台",
+  "url":"https://www.example.com/",
+  "description":"漫剧在线看平台，提供都市、玄幻、悬疑、日常等多题材漫剧在线看内容，章节完整、更新稳定。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"漫剧在线看",
+    "description":"专注漫剧在线看内容的品牌平台"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 题材筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardsGrid .card');
+  var input=document.getElementById('searchInput');
+  var noResult=document.getElementById('noResult');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(input.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var text=card.textContent.toLowerCase();
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okKw=!kw||text.indexOf(kw)>-1;
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    if(!cards.length)return;
+    showToast('已为你筛选漫剧在线看内容');
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var cnt=btn.querySelector('.cnt');
+      var num=parseInt(cnt.textContent,10)||0;
+      var active=btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      cnt.textContent=active?num+1:num-1;
+      btn.firstChild.nodeValue=active?'♥ 已喜欢 ':'♡ 喜欢 ';
+    });
+  });
+
+  // 收藏状态
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      btn.textContent=active?'★ 已收藏':'☆ 收藏';
+      showToast(active?'已收藏，可在追更列表中查看':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=location.href.split('#')[0];
+      var data=(btn.getAttribute('data-copy')||'')+' '+base;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(data).then(function(){showToast('链接已复制');},function(){showToast('已复制（请手动粘贴）');});
+      }else{
+        showToast('链接已复制');
+      }
+    });
+  });
+
+  // 分享提示
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.textContent=active?'↗ 已分享':'↗ 分享';
+      showToast('分享链接已准备，可发送给好友');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var ans=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      ans.style.maxHeight=open?ans.scrollHeight+'px':'0px';
+    });
+  });
+
+  // 投稿弹窗
+  var mask=document.getElementById('modalMask');
+  document.getElementById('openModalBtn').addEventListener('click',function(){
+    mask.classList.add('show');
+    document.getElementById('closeModal').focus();
+  });
+  document.getElementById('closeModal').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.getElementById('modalConfirm').addEventListener('click',function(){
+    mask.classList.remove('show');
+    showToast('推荐已提交，感谢你的分享');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
